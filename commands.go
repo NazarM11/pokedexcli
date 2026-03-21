@@ -22,6 +22,7 @@ func commandHelp(cfg *config, args []string) error {
 	fmt.Println("explore: Prints all pokemons from selected region")
 	fmt.Println("catch: Throws a pokeball with a chance to catch it")
 	fmt.Println("inspect: Prints chosen pokemon info(if they are caught)")
+	fmt.Println("pokedex: Prints all pokemons you have caught)")
 	return nil
 }
 
